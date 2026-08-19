@@ -1,6 +1,6 @@
 cask "grillforge" do
-  version "0.2.27"
-  sha256 "ec8202ec16750e2ba03e3d4d7baeb324b6ad54e3c47d9ca650379251d9207dfd"
+  version "0.2.28"
+  sha256 "c4d46135fb76654b49e98569b343b6a71c92c08c419c6180690b35dd3d1cd0d3"
 
   url "https://github.com/liiiiwh/GrillForge/releases/download/v#{version}/GrillForge-v#{version}-macos-universal.zip",
       verified: "github.com/liiiiwh/GrillForge/"
