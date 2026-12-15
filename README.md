@@ -1,4 +1,23 @@
-# Homebrew Tap for GrillForge
+# Homebrew Tap (`liiiiwh/homebrew-tap`)
+
+## Colab Studio
+
+Local multi-GPU AI studio powered by Google Colab and Google Drive (`mycolab` CLI):
+
+```bash
+brew install liiiiwh/tap/colab-studio
+mycolab start
+```
+
+Upgrade later with:
+
+```bash
+brew upgrade colab-studio
+```
+
+Source and releases: <https://github.com/liiiiwh/colab-studio>
+
+## GrillForge
 
 Install the latest notarized Universal macOS build:
 
@@ -12,4 +31,4 @@ Upgrade later with:
 brew upgrade --cask grillforge
 ```
 
-GrillForge source and releases: <https://github.com/liiiiwh/GrillForge>
+Source and releases: <https://github.com/liiiiwh/GrillForge>
