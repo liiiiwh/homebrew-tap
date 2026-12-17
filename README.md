@@ -16,19 +16,3 @@ brew upgrade colab-studio
 ```
 
 Source and releases: <https://github.com/liiiiwh/colab-studio>
-
-## GrillForge
-
-Install the latest notarized Universal macOS build:
-
-```bash
-brew install --cask liiiiwh/tap/grillforge
-```
-
-Upgrade later with:
-
-```bash
-brew upgrade --cask grillforge
-```
-
-Source and releases: <https://github.com/liiiiwh/GrillForge>
