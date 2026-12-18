@@ -1,8 +1,8 @@
 class ColabStudio < Formula
   desc "Local multi-GPU AI studio powered by Google Colab and Google Drive"
   homepage "https://github.com/liiiiwh/colab-studio"
-  url "https://github.com/liiiiwh/colab-studio/archive/refs/tags/v0.1.22.tar.gz"
-  sha256 "773e743c2a27af6dbc8794513741e29f8e484acaec060cf0d38423dcbb3283b1"
+  url "https://github.com/liiiiwh/colab-studio/archive/refs/tags/v0.1.23.tar.gz"
+  sha256 "e0834160c5875b90aac51e6268fb16d78b276d0bac46f233b7e14405116bce8d"
   license "MIT"
   head "https://github.com/liiiiwh/colab-studio.git", branch: "main"
 
